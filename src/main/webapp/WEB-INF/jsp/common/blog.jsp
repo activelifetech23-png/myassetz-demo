@@ -220,6 +220,18 @@
 					
 					
 					</div>
+					<div class="row pt-30" id="blogcard">
+						<div class="col-md-4">
+							<a href="/blog-details/SWP-How-a-Waiting-Period-Can-Build-Your-Corpus">
+								<div class="card">
+									<div class="card-body">
+										<img class="img-fluid mb-20" src="/images/blog/swp/swp-1-no-waiting-period.png">
+										<h5>SWP: How a Waiting Period Can Build Your Corpus ...</h5>
+									</div>
+								</div>
+							</a>
+						</div>
+					</div>
 						
 					</div>
 					<div class="tab-pane " id="2">

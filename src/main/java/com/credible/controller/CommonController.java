@@ -639,6 +639,14 @@ public class CommonController {
 		return "layout/layout";
 	}
 	
+	@RequestMapping("/blog-details/SWP-How-a-Waiting-Period-Can-Build-Your-Corpus")
+	public String SWP_How_a_Waiting_Period_Can_Build_Your_Corpus(HttpServletRequest request, HttpServletResponse response) 
+	{
+		request.setAttribute("page", "SWP-How-a-Waiting-Period-Can-Build-Your-Corpus");
+		request.setAttribute("jsp", "../common/swp-waiting-period.jsp");
+		return "layout/layout";
+	}
+	
 	@RequestMapping("/blog-details/Planting-Dreams-Early")
 	public String Planting_Dreams_Early(HttpServletRequest request, HttpServletResponse response) 
 	{
