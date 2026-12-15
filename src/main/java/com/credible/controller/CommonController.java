@@ -647,6 +647,14 @@ public class CommonController {
 		return "layout/layout";
 	}
 	
+	@RequestMapping("/blog-details/Step-Up-SWP-Inflation-Adjusted-Monthly-Income")
+	public String Step_Up_SWP_Inflation_Adjusted_Monthly_Income(HttpServletRequest request, HttpServletResponse response) 
+	{
+		request.setAttribute("page", "Step-Up-SWP-Inflation-Adjusted-Monthly-Income");
+		request.setAttribute("jsp", "../common/step-up-swp.jsp");
+		return "layout/layout";
+	}
+	
 	@RequestMapping("/blog-details/Planting-Dreams-Early")
 	public String Planting_Dreams_Early(HttpServletRequest request, HttpServletResponse response) 
 	{

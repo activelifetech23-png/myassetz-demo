@@ -148,6 +148,16 @@
 					<div class="tab-pane active" id="1">
 						<div class="row" id="blogcard">
 						<div class="col-md-4">
+							<a href="/blog-details/Step-Up-SWP-Inflation-Adjusted-Monthly-Income">
+								<div class="card">
+									<div class="card-body">
+										<img class="img-fluid mb-20" src="/images/blog/swp/step-up-swp-chart.png">
+										<h5>Step-Up SWP: Build an Inflation-Adjusted Monthly Income ...</h5>
+									</div>
+								</div>
+							</a>
+						</div>
+						<div class="col-md-4">
 							<a href="/blog-details/SWP-How-a-Waiting-Period-Can-Build-Your-Corpus">
 								<div class="card">
 									<div class="card-body">
@@ -168,6 +178,8 @@
 											</div>
 											</a>
 						            </div>
+						</div>
+						<div class="row pt-30" id="blogcard">
 						<div class="col-md-4">
 								<a href="/blog-details/How-to-Build-a-1-Crore-Portfolio-from-Zero">
 			                  	<div class="card">
@@ -179,8 +191,6 @@
 								</div>
 								</a>
 			            </div>
-						</div>
-						<div class="row pt-30" id="blogcard">
 						<div class="col-md-4">
 							<a href="/blog-details/Why-Large-Cap-Funds-Should-Be-Part-of-Your-Core-Portfolio">
 			              	<div class="card">
@@ -203,6 +213,8 @@
 								</div>
 							</a>
 						</div>
+						</div>
+						<div class="row pt-30" id="blogcard">
 						<div class="col-md-4">
 							<a href="/blog-details/Planting-Dreams-Early">
 								<div class="card">
@@ -214,8 +226,6 @@
 								</div>
 							</a>
 						</div>
-						</div>
-						<div class="row pt-30" id="blogcard">
 						<div class="col-md-4">
 							<a href="/blog-details/Succession-Planning-for-Family-Businesses-in-India">
 								<div class="card">
